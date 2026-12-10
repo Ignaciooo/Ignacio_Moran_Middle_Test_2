@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ignacio_Moran_Middle_Test_2/Ignacio_Moran_Middle_Test_2.vcxproj" />
+</Solution>
